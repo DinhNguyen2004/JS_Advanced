@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Objects</h1>
+<h2>The Object.preventExtensions() Method</h2>
+
+<p id="demo"></p>
+
+<script>
+"use strict"
+// Create Object
+const person = {firstName:"John", lastName:"Doe"};
+
+// Prevent Extensions
+Object.preventExtensions(person)
+
+// Test Error
+let text = "";
+try {
+  person.nationality = "English";
+}
+catch (err) {
+  text = err;
+}
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+</body>
+</html>
+
+<!-- 
+JavaScript Objects
+The Object.preventExtensions() Method
+TypeError: Cannot add property nationality, object is not extensible
+-->
+
+<!-- Another Array -->
+
+<!-- <!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Objects</h1>
+<h2>The Object.preventExtensions() Method</h2>
+
+<p id="demo"></p>
+
+<script>
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+Object.preventExtensions(fruits);
+
+// Test Error
+let text = "";
+try {
+  fruits.push("Kiwi");
+}
+catch (err) {
+  text = err;
+}
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+</body>
+</html> -->
+
+<!-- JavaScript Objects
+The Object.preventExtensions() Method
+TypeError: Cannot add property 4, object is not extensible -->

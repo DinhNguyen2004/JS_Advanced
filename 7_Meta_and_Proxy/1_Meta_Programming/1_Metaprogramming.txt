@@ -1,0 +1,15 @@
+Metaprogramming
+Metaprogramming refers to a number of ways a program can manipulate itself:
+
+- Modify objects at runtime
+- Inspect objects at runtime
+- Control objects at runtime
+- Intercept running operations
+- Modify functions, and classes
+- Generate dynamic code
+
+
+The Easy Explanation
+- Normally, code handles data.
+
+- With metaprogramming, code handles code.

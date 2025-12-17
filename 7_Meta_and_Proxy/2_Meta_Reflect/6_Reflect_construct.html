@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Reflect.construct()</h2>
+
+    <p>The Reflect.construct() method acts like the new operator, creating a new instance of target with the provided arguments. newTarget allows for custom new.target values for subclassing.</p>
+
+    <h4>Example:</h4>
+    <p>Create a new Array</p>
+
+    <p id="demo"></p>
+
+    <script>
+        // Create a new Array
+        const colors = Reflect.construct(Array, ["red", "green", "blue"])
+
+        document.getElementById('demo').innerHTML = colors
+
+        // Same as the new keyword:
+        // const colros = new Array(['red'...])
+
+
+        // Syntax: Reflect.construct(obj, args[, newTarget])
+
+
+    </script>
+</body>
+</html>

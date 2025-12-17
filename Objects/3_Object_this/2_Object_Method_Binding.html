@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>The JavaScript <i>this</i> Keyword</h1>
+
+<p>In this example, <b>this</b> refers to the <b>person object</b>.</p>
+
+<p id="demo"></p>
+
+<script>
+// Create an object:
+const person = {
+  firstName  : "John",
+  lastName   : "Doe",
+  id     : 5566,
+  myFunction : function() {
+    return this;
+  }
+};
+
+// Display data from the object:
+document.getElementById("demo").innerHTML = person.myFunction();
+</script>
+
+<div>
+    Another Exmaple: 
+</div>
+
+<p id="demo2"></p>
+
+<script>
+    const person1 = {
+          firstName: "John",
+  lastName: "Doe",
+  id: 5566,
+  fullName : function() {
+    return this.firstName + " " + this.lastName;
+  }
+    }
+
+    // Display data from the object:
+document.getElementById("demo2").innerHTML = person1.fullName();
+</script>
+</body>
+</html>

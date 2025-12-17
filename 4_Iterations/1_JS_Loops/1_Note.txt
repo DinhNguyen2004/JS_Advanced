@@ -1,0 +1,6 @@
+for	Iterates over values and expressions
+while	Iterates over a condition
+do...while	Iterates over a condition
+for...in	Iterates over the properties of an Object
+for...of	Iterates over array like objects
+forEach()	Iterates over each element in an Array

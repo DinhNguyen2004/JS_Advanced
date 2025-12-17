@@ -1,0 +1,7 @@
+The Promise Object represents the completion or failure of an asynchronous operation and its results.
+
+A Promise can have 3 states:
+
+pending	initial state
+rejected	operation failed
+fulfilled	operation completed

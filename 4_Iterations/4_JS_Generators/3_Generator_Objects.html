@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=!, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        Generator Objects
+        <p>
+        A Generator Object is returned by the generator function.</p>
+
+        It conforms to both the iterable and iterator protocols, meaning it can be iterated over using for...of loops.
+    </div>
+    
+    <p id="demo"></p>
+
+    <script>
+        function* myStream() {
+            // return {value: 1, done: false}
+            yield 1;
+
+            // return {value: 2, done: false}
+            yield 2;
+
+            // return {value: 3, done: true}
+            return 3
+        }
+
+        // Create a Generator
+        let myGenerator = myStream();
+        let text = "";
+
+        // Loop the Generator
+        for (let value of myGenerator) {
+            text += value + "<br>";
+        }
+
+        document.getElementById('demo').innerHTML = text
+    </script>
+</body>
+
+</html>

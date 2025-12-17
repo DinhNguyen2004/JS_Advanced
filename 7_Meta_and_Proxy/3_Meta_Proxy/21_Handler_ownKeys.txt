@@ -1,0 +1,17 @@
+handler.ownKeys()
+Intercepts operations listing keys (property names or symbols).
+
+ownKeys(obj) {
+  return Reflect.ownKeys(obj);
+}
+
+Triggered by:
+Object.keys()
+Object.getOwnPropertyNames()
+Object.getOwnPropertySymbols()
+
+Parameters
+obj - the target object
+
+Must Return
+array of keys with no duplicates

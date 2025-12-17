@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Asynchronus Patterns</h2>
+
+    <ul>
+        <li>Events</li>
+        <li>Callbacks</li>
+        <li>Promises</li>
+        <li>Async/Await</li>
+    </ul>
+
+    <h3>JavaScript Events</h3>
+    <p><strong>Events</strong> are actions or occurrences that happen in the browser, often triggered by user interactions (like clicks, keypresses, or form submissions) or by the browser itself (like page loading or resizing).</p>
+
+    <strong><i>Example (Events)</i></strong>
+    <button onclick="displayDate()">The time is?</button>
+
+    <script>
+        function displayDate() {
+            document.getElementById('demo').innerHTML = Date();
+        }
+    </script>
+
+    <p id="demo"></p>
+
+    <hr>
+    <h2>JavaScript Callbacks</h2>
+
+    <p>A callback is a function that is passed as an argument to another function, and is intended to be executed at a later point in time, typically when a specific event occurs or an asynchronous operation completes.</p>
+
+    <p>In the example below, myDisplayer is a called a callback function.</p>
+
+    <p>is passed to myCalculator() as an argument.</p>
+
+    <strong><i>Example (Callbacks)</i></strong>
+    
+    <p id="demo2"></p>
+    <script>
+        function myDisplayer(some) {
+            document.getElementById('demo2').innerHTML = some
+        }
+
+        function myCalculator(num1, num2, myCallback) {
+            let sum = num1 + num2;
+            myCallback(sum)
+        }
+
+        myCalculator(5, 5, myDisplayer)
+    </script>
+    
+    <hr>
+    <h2>JavaScript Promises</h2>
+    <p>Promises represent a value that may be available now, later, or never.</p>
+
+    <strong><i>Example (Promises)</i></strong>
+
+    <!-- fetch("https://api.example.com")
+  then(response => response.json())
+  .then(data => console.log(data))
+  .catch(error => console.error(error)); -->
+    <hr>
+   <h2>JavaScript Async/Await</h2>
+   <p>Async/Await is a modern, cleaner way to handle asynchronous code.</p>
+   <p>It makes asynchronous code look synchronous and easier to read.</p>
+
+   <strong><i>Example (Async/Await)</i></strong>
+   <script>
+        async function getData() {
+            try {
+                const res = await fetch("https://api.example.com")
+                const dataa = await res.json()
+                console.log(data);
+            } catch (err) {
+                console.log(err)
+            }
+        }
+   </script>
+
+   <hr>
+   <h2>Asynchronus Summary</h2>
+
+   Synchronus	Executes line by line, blocking the next task.
+Asynchonus	Allows other code to run while waiting for tasks to finish.
+Events	Stores callback function waiting to be executed.
+Promises	Tools to handle asynchronous operations cleanly.
+Async/Await	A modern, cleaner way to handle asynchronous code.
+</body>
+</html>

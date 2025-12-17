@@ -1,0 +1,6 @@
+Revised December 2025
+Name	Description
+catch()	Provides a function to be called when a promise is rejected
+finally()	Provides a function to be called when a promise is fulfilled or rejected
+then()	Provide two functions to be called when a promise is fulfilled or rejected
+

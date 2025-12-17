@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+
+    <script>
+        function myDisplayer(something) {
+            document.getElementById('demo').innerHTML = something
+        }
+
+        function myCalculator(num1, num2, myCallback) {
+            let sum = num1 + num2
+            myCallback(sum);
+        }
+
+        myCalculator(5, 5, myDisplayer);
+    </script>
+    
+    <hr>
+    <h2>JS_setTimeout()</h2>
+
+    <p id="demo2"></p>
+
+    <script>
+        setTimeout(myFunction, 3000)
+
+        function myFunction() {
+            document.getElementById("demo2").innerHTML = "I love You !!";
+            }
+    </script>
+
+    <!-- In the example above, myFunction is used as a callback.
+
+myFunction is passed to setTimeout() as an argument.
+
+3000 is the number of milliseconds before time-out, so myFunction() will be called after 3 seconds. -->
+
+    <hr>
+    <h2>Example Another</h2>
+
+    <p id="demo3"></p>
+
+    <script>
+        setTimeout(function() { myFunction("I love You !!!"); }, 3000)
+
+        function myFunction(value) {
+            document.getElementById('demo3').innerHTML = value
+        }
+    </script>
+</body>
+</html>

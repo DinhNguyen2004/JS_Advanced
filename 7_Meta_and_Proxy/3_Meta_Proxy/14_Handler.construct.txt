@@ -1,0 +1,27 @@
+handler.construct
+Intercepts the new operator.
+
+construct(obj, args, newTarget) {
+  return Reflect.construct(obj, args, newTarget);
+}
+
+Triggered by:
+nex proxy()
+
+
+Parameters:
+obj - the constructor object
+args - the array of arguments passed
+newTarget - the constructor
+Must Return
+An Object (The new instance)
+
+
+
+The construct trap only runs when you use new.
+
+const obj = {}  // No trap
+Object.create() // No trap
+
+class User {};
+new User();     // No trap

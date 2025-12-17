@@ -1,0 +1,26 @@
+What is a Proxy?
+A Proxy is an JavaScript object that can wrap other objects.
+
+A Proxy lets you control operations on other objects.
+
+A Proxy can trap and intercept code when someone is:
+
+Reading a property (get)
+Setting a property (set)
+Deleting a property (deleteProperty)
+Checking if a property exists (has)
+Calling a function (apply)
+Constructing an object (construct)
+
+
+
+Note
+A Proxy lets you run your own code when someone interacts with an object.
+
+A Proxy gan be a middleman between your code and a JavaScript object.
+
+
+_Proxy_Syntax: const proxy = new Proxy(target, handler);
++ target - the original object or function
++ handler - an object with trap methods
+

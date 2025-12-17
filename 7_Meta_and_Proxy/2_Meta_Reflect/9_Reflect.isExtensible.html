@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h3>Reflect.isExtensible()</h3>
+
+    <p>The Reflect.isExtensible() method Checks if an object is extensible (can have properties added), similar to
+        Object.isExtensible().</p>
+
+    <p>let answer = Reflect.isExtensible(obj);</p>
+
+    <p>let answer = Object.isExtensible(obj);</p>
+
+    <!-- Note -->
+
+    <!-- 
+
+    Object.isExtensible() is a user method - not part of the internal trap machinery.
+
+Reflect.isExtensible() maps directly to the internal [[IsExtensible]] method.
+
+Reflect.isExtensible() correctly handles primitive targets, which matters when proxied.
+   
+Reflect.isExtensible(1); // TypeError
+Object.isExtensible(1);  // false (does not throw)
+
+-->
+</body>
+
+</html>

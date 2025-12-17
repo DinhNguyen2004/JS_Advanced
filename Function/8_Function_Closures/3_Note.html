@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Undeclared variables (created without a keyword var, let, const), are always global, even if they are created inside a function.</p>
+
+    <p id="demo"></p>
+
+    <script>
+        myFunction()
+        
+        function myFunction() {
+            a = 4;
+        }
+        
+        document.getElementById('demo').textContent = a
+    </script>
+</body>
+</html>

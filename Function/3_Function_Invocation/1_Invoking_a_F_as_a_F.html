@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+
+    <script>
+        function myFunction(a,b) { return a * b }
+
+        document.getElementById('demo').textContent = myFunction(3,4)
+    </script>
+
+    <div>
+        myFunction() and window.myFunction() is the same function: But not very good practice
+    </div>
+
+    <p id="demo2"></p>
+
+    <script>
+        function myFunction(a,b) { return a * b }
+
+        document.getElementById("demo2").innerHTML = window.myFunction(10, 2); 
+    </script>
+</body>
+</html>

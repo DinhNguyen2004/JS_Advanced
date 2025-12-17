@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Modify Objects</h1>
+
+    <p>I typical metaprogramming task is to <b>modify object behaviour</b></p>
+
+    <p id="demo"></p>
+
+    <script>
+        const person = {name: "John", age: 41}
+
+        // Define "name" to return "secret"
+
+        Object.defineProperty(person, "name", {
+            get() { return "secret" }
+        })
+
+        let name = person.name
+        document.getElementById('demo').innerHTML = name
+    </script>
+</body>
+</html>

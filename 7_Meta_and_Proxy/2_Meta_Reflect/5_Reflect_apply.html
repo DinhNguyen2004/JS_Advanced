@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Reflect.aplly()</h2>
+
+    <p>The Reflect.apply() method calls a function with a this value and an argument array.</p>
+
+    <h4>Example</h4>
+    
+    <p id="demo"></p>
+
+    <script>
+        // Create a Function
+        function greet(message) {
+            return message + "," + this.name 
+        }
+
+        // Create an Object
+        const person = {name: "Jan"}
+
+        // Apply the Function to the object
+        let msg = Reflect.apply(greet, person, ["Hello"])
+
+        document.getElementById('demo').innerHTML = msg
+    </script>
+</body>
+</html>

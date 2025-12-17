@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+
+    <script>
+        function myDisplayer(some) {
+            document.getElementById('demo').innerHTML = some
+        }
+        async function myFunction() {
+            return "Hello"
+        }
+
+        myFunction().then(
+            function(value) {myDisplayer(value)},
+            function(error) {myDisplayer(error)}
+        )
+    </script>
+
+    <hr>
+    <h3>Or simpler, since you expect a normal value (a normal response, not an error):</h3>
+
+    <p id="demo2"></p>
+
+    <script>
+         function myDisplayer(some) {
+            document.getElementById('demo2').innerHTML = some
+        }
+
+        async function myFunction() {
+            return "Hello"
+        }
+
+        myFunction().then(
+            function(value) {myDisplayer(value)},
+        )
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <b>Undefined</b>
+    <p id="demo"></p>
+
+    <script>
+        function Person(first, last, age, eye) {
+            this.firstName = first;
+            this.lastName = last;
+            this.age = age;
+            this.eyeColor = eye;
+        }
+
+        Person.nationality = 'English'
+        // Create 2 Person objects
+        const myFather = new Person("John", "Doe", 50, "blue");
+        // Display nationality
+        document.getElementById("demo").innerHTML =
+            "My father is " + myFather.nationality
+    </script>
+
+    <b>But add .prototype</b>
+    <p id="demo2"></p>
+
+     <script>
+        function Person(first, last, age, eye) {
+            this.firstName = first;
+            this.lastName = last;
+            this.age = age;
+            this.eyeColor = eye;
+        }
+
+        Person.prototype.nationality = 'English'
+        // Create 2 Person objects
+        const myFather1 = new Person("John", "Doe", 50, "blue");
+        // Display nationality
+        document.getElementById("demo2").innerHTML =
+            "My father is " + myFather1.nationality
+    </script>
+</body>
+
+</html>

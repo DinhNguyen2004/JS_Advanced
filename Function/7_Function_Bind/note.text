@@ -1,0 +1,1 @@
+sử dụng Bind đôi khi để tránh trường hợp mất THIS. Mà dùng this có sử dụng setTimeout hàm đó thì sẽ undefined

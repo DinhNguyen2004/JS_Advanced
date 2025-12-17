@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Inspecting Objects</h1>
+
+    <p>With the method Object.keys() you can <b>inspect object properties</b></p>
+
+    <p>Using Object.keys() is a simple example of metaprogramming</p>
+
+    <p>Example:</p>
+
+    <p id="demo"></p>
+    <script>
+        // Create an Obect
+        const user = {name: "Jan", age: 40}
+
+        // Fill Array with Object keys
+        const myArr = Object.keys(user)
+
+        document.getElementById('demo').innerHTML = myArr
+    </script>
+</body>
+</html>

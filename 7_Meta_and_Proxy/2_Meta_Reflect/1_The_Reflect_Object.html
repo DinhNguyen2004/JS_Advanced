@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example</h1>
+    <h3>With Reflect.has(), you get the <b>in</b> operator as a function</h3>
+
+    <h3>With Reflect.delete(), you get the <b>delete</b> operator as a function</h3>
+
+    <h3>Why Reflect</h3>
+    <p><i>Reflect is safe and flexible, especially when used inside a Proxy</i></p>
+
+    <h3>Reflect.has()</h3>
+
+    <p>The Reflect.has() method checks if an object has a specific property</p>
+
+    <p>The Reflect.has() method is similar to the <b>in</b></p>
+
+    <hr>
+    <h3>Check if Property Exists</h3>
+
+    <p id="demo"></p>
+
+    <script>
+        // create an Object
+        const person = { name: "John", lastName: "Doe"}
+
+        // Is name a Property?
+        let answer = Reflect.has(person, "name")
+
+        document.getElementById('demo').innerHTML = "The answer is " + answer
+    </script>
+
+    <hr>
+    <h4>Same as using the <b>in</b> operator</h4>
+
+    <p id="demo2"></p>
+
+    <script>
+        // Create an Object
+        const person2 = {name: "John", lastname: "Doe"};
+
+        // Is name in Object
+        let answer2 = "name" in person;
+
+        document.getElementById('demo2').innerHTML = "The answer is " + answer;
+    </script>
+</body>
+</html>

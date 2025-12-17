@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Reflect.get()</h3>
+
+    <p>The Reflect.get() method retrieves the value of a property:</p>
+
+    <h4>Example</h4>
+    <p id="demo"></p>
+
+    <script>
+        // Create an Object
+        const user = {name: "Jan", age: 40}
+
+        let age = Reflect.get(user, "age")
+
+        document.getElementById('demo').innerHTML = age
+    </script>
+
+    <hr>
+    <h5>Same as</h5>
+    <p id="demo2"></p>
+    <script>
+        const user2 = {name: "Jan", age: 40}
+
+        let age2 = user2.age
+
+        document.getElementById('demo2').innerHTML = age2
+    </script>
+
+    
+</body>
+</html>

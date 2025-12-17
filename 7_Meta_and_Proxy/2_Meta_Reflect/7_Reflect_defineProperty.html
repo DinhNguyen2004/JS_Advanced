@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Reflect.defineProperty</h2>
+
+    <p>The Reflect.defineProperty() defines or modifies a property.</p>
+
+    <p id="demo"></p>
+
+    <script>
+        // Create an Object
+        const user = {}
+
+        // Define a new Property
+        Reflect.defineProperty(user, "id", {
+            value: 123,
+            writable: false
+        })
+
+        // Same as using Object.defineProperty(..., "...", {})
+    </script>
+</body>
+</html>

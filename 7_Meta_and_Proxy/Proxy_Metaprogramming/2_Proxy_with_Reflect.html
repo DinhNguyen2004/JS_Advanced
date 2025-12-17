@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Proxy with Reflect</h1>
+
+    <p>Reflect makes Proxy behavior match normal object behavior</p>
+
+    <p>In the example below:</p>
+
+    <ul>
+        <li>A user object is wrapped in a Proxy</li>
+        <li>The Proxy uses a set() trap to log when a property is set</li>
+        <li>The set trap uses Reflect.set() for safe forwarding</li>
+    </ul>
+</body>
+</html>

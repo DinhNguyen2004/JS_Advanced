@@ -1,0 +1,15 @@
+Intercepts checking if an object is extensible.
+
+isExtensible(obj) {
+  return Reflect.isExtensible(obj);
+}
+
+Triggered by:
+Object.isExtensible()
+
+Parameters
+obj - the target object
+
+Must Return
+true - for yes
+false - for no

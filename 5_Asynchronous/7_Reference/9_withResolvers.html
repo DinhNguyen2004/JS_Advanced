@@ -1,0 +1,18 @@
+const { promise, resolve, reject } = Promise.withResolvers();
+
+// You can now use 'resolve' and 'reject' anywhere in your code
+// to control the state of 'promise'.
+
+// Simulate async work
+setTimeout(() => {
+  const success = Math.random() > 0.5;
+  if (success) {
+    resolve("Operation successful!");
+  } else {
+    reject("Operation failed!");
+  }
+}, 1000);
+
+promise
+  .then((message) => text = message))
+  .catch((error) => text = error);

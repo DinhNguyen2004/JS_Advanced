@@ -1,0 +1,16 @@
+Before Reflect
+Before Reflect, object operations were scattered:
+
+Using operators like in and delete
+Using methods like Object.defineProperty
+Using language mechanisms like [[Get]] and [[Set]]
+
+----
+After Reflect
+Reflect brings all object operations into clean methods:
+
+Reflect methods unifies object operations
+Reflect methods are more predictable than operators (in/delete)
+Reflect methods provides standard return values instead of errors
+Reflect methods are cleaner and safer for meta-programming
+Reflect methods are tailored for the Proxy object

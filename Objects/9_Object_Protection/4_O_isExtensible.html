@@ -1,0 +1,38 @@
+<!-- 
+ JavaScript Object.isExtensible()
+You can use Object.isExtensible() to check if an object is extensible.
+
+The Object.isExtensible() returns true if an object is extensible.
+-->
+
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Objects</h1>
+<h2>The Object.isExtensible() Method</h2>
+
+<p id="demo"></p>
+<p id="demo2"></p>
+
+<script>
+// Create Object
+const person = {firstName:"John", lastName:"Doe"};
+// Create Array
+const fruits = ["Bananas", "Orange", "Apple", "Mango"]
+// Prevent Extensions
+Object.preventExtensions(person);
+Object.preventExtensions(fruits);
+
+// This will return false
+let answer =  Object.isExtensible(person)
+let answer2 =  Object.isExtensible(fruits)
+
+document.getElementById("demo").innerHTML =answer;
+document.getElementById("demo2").innerHTML =answer2;
+</script>
+
+</body>
+</html>
+
+

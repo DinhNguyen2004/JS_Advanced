@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+    
+    <script>
+        let x = this
+
+        document.getElementById('demo').innerHTML = x
+    </script>
+
+    <div>
+        In strict mode, when used alone, this also refers to the global object:
+    </div>
+
+    <p id="demo2"></p>
+    <script>
+        'use strict'
+        let y = this
+
+        document.getElementById('demo2').innerHTML = y
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+
+    <script>
+        function* myStream() {
+            // return {value:1, done: false}
+            yield 1;
+            
+            // return {value:2, done: false}
+            yield 2;
+
+            // return {value:3, done: false}
+            yield 3;
+        }
+
+        let myGenerator = myStream();
+        let text = "";
+
+        for (let value of myGenerator) {
+            text += "<br>" + value
+        }
+
+        document.getElementById('demo').innerHTML = text;
+    </script>
+</body>
+</html>

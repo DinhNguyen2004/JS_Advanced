@@ -1,0 +1,16 @@
+async function myFunction () {
+    return "Hello"
+}
+
+Is the same as:
+
+function myFunction() {
+    return Promise.resolve("Hello")
+}
+
+=> Here is how to use the Promise:
+
+myFunction().then(
+    function(value) {... if successful}
+    function(error) {.. if some error}
+)

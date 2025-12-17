@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Method arguments.length</p>
+    <p id="demo"></p>
+
+    <script>
+        function myFunction(a,b) {
+            return arguments.length
+        }
+
+        document.getElementById('demo').textContent = myFunction(1,2)
+    </script>
+
+    <p>Method toString()</p>
+    <p id="demo2"></p>
+
+    <script>
+        function myFunction(a,b) {
+            return a * b
+        }
+
+        document.getElementById('demo2').textContent = myFunction.toString()
+    </script>
+</body>
+</html>

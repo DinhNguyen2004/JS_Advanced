@@ -1,0 +1,22 @@
+Proxy Traps
+A trap is a function inside a Proxy handler.
+
+It runs whenever a specific operation is performed on the Proxy.
+
+Below is a complete and accurate explanation of every JavaScript Proxy trap, what triggers them, their parameters, and what they are expected to return.
+
+
+Trap Name	Triggered when
+get	        A property is read
+set	        A property is changed
+has	        Using the in operator
+deleteProperty	A property is deleted
+apply	    A function is called
+construct	An object is cretated (with new)
+getOwnPropertyDescriptor	A property descriptor is retrieved
+defineProperty	A property is defined
+getPrototypeOf	A prototype is retrieved
+setPrototypeOf	A prototype is set
+isExtensible	Extensibility is checked
+preventExtensions	Existenibility is prevented
+ownKeys	    Properties are listed

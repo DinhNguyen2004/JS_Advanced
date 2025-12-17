@@ -1,0 +1,5 @@
+Prototype Properties
+JavaScript objects inherit the properties of their prototype.
+
+The delete keyword does not delete inherited properties, but if you delete a prototype property, 
+it will affect all objects inherited from the prototype.

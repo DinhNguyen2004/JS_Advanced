@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Conditional Control Flow</p>
+    <ul>
+        <li>if</li>
+        <li>if...else</li>
+        <li>switch</li>
+        <li>ternary ?:</li>
+    </ul>
+
+    <p>Loops (Repetition Control Flow)</p>
+    <ul>
+        <li>for</li>
+        <li>while</li>
+        <li>do...while</li>
+    </ul>
+    
+    <p>Jump Statements</p>
+    <ul>
+        <li>break - exits a loop or switch</li>
+        <li>continue - skips the current loop iteration</li>
+        <li>return - exits from a function</li>
+        <li>throw - jumps to error handling</li>
+    </ul>
+
+    <p id="demo"></p>
+    <script>
+        let text = "";
+        for (let i = 0; i < 10; i++) {
+            if (i === 3) { break; }
+            text += "The number is " + i + "<br>";
+        }
+
+        document.getElementById('demo').innerHTML = text
+    </script>
+</body>
+</html>

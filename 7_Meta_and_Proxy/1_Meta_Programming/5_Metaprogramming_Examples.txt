@@ -1,0 +1,7 @@
+Consept	Description
+Validation	- Restrict the values that can be set to a property
+Logging	- Display property changes using a Proxy
+Debugging - Intercept an operation using a Proxy
+Frameworks - Vue, MobX, and Svelte use metaprogramming to detect state changes
+ORM / database mapping - Wrap objects and creates fields based on database schema
+Dynamic APIs - Create functions or object structures at runtime

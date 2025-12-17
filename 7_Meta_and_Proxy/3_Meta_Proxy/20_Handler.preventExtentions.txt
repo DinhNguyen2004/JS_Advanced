@@ -1,0 +1,17 @@
+handler.preventExtentions()
+Intercepts making an object non-extensible.
+
+preventExtensions(obj) {
+  return Reflect.preventExtensions(obj);
+}
+
+Triggered by:
+Object.preventExtensions()
+
+Parameters
+obj - the target object
+
+Must Return
+
+true - for success
+false - for failure

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>The Reflect Object</h1>
+<h2>The ownKeys() Method</h2>
+
+<p id="demo"></p>
+
+<script>
+const sym = Symbol("secret");
+const obj = { a: 1, [sym]: 2 };
+
+let keys = Reflect.ownKeys(obj);
+let text = "Object keys: <br>";
+
+keys.forEach(myFunction);
+
+function myFunction(value, index, array) {
+  let typ = typeof array[index];
+  let add = typ + " ";
+  if (typ != "symbol") {
+    add += value;
+  } else {
+    add += "secret"
+  };
+  text += add + "<br>";
+}
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+<!-- Almost the same as using Object.keys(): -->
+ <!-- let keys = Object.keys(obj); -->
+
+ <!-- Note: WHy Using Reflect? -->
+  <!-- 
+ Reflect.ownKeys() also returns symbols.
+
+Object.keys() does not.
+  -->
+</body>
+</html>

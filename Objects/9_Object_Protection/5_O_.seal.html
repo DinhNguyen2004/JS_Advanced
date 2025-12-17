@@ -1,0 +1,49 @@
+<!-- 
+ The Object.seal() method prevents additions or deletions of new properties.
+
+The Object.seal() method makes existing properties non-configurable.
+
+The Object.isSealed() method can be used to check if an object is sealed.
+-->
+
+<!-- 
+Note
+The Object.seal() method will fail silently in 
+non-strict mode and throw a TypeError in strict mode. -->
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Objects</h1>
+<h2>The Object.seal() Method</h2>
+
+<p id="demo"></p>
+
+<script>
+"use strict"
+// Create Object
+const person = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 50,
+  eyeColor: "blue"
+};
+
+// Seal Object
+Object.seal(person)
+
+// Test Error
+let text = "";
+try {
+  delete person.age;
+  text = Object.values(person);
+}
+catch (err) {
+  text = err;
+}
+
+document.getElementById("demo").innerHTML = text;
+</script>
+
+</body>
+</html>

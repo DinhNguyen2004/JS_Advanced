@@ -1,0 +1,40 @@
+Proxy and Reflect
+Proxy was designed first. Reflect was designed second.
+
+Proxy was designed to allow JavaScript developers to:
+
+Intercept property access
+Override default property behaviors
+Validate data
+Wrap functions
+Virtualize objects
+Create reactive objects
+The idea of Proxy was developed during the ES6 (2015) design phase before Reflect existed.
+
+However, Proxy had a big issue:
+
+"How to forward an intercepted operations safely?"
+
+JavaScript had no functional equivalents of many operations.
+
+Because of this limitation, Reflect was invented.
+
+JavaScript Reflect History
+Reflect was introduced because Proxy needed it.
+
+Before Reflect:
+
+delete, in, new were operators
+some operations threw errors
+object operations returned inconsistent values
+no generic version of property access existed
+no way to forward constructor calls
+This made Proxy impossible to implement safely.
+
+So ES6 (2015) introduced Reflect to:
+
+provide clean, function-based versions of every internal operation
+return predictable booleans instead of objects
+avoid unnecessary errors
+mirror the JavaScript engine's behavior
+give Proxy traps a reliable forward-path

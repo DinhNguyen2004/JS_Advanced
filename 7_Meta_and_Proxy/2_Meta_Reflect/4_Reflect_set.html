@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Reflect.set()</h4>
+    <p>The Reflect.set() method sets the value of a property:</p>
+
+    <h4>Example</h4>
+    <p id="demo"></p>
+
+    <script>
+        // Create an Object
+        const user = {name: "Jan", age: 40}
+
+        // 
+        Reflect.set(user, "age", 50)
+
+        // let age = Reflect.set(user, "age")
+        document.getElementById('demo').innerHTML = "Age is now " + user.age
+    </script>
+
+    <!-- Same as user.age = 50 -->
+</body>
+</html>

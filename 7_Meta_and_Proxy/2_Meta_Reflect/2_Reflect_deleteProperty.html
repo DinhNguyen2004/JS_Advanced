@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Reflect.deleteProperty()</h2>
+
+    <p>The Reflect.deleteProperty() method deletes a property from an object.</p>
+
+    <p>The Reflect.deleteProperty() method is similar to the delete operator.</p>
+
+    <h4>Deleting a Property</h4>
+    
+    <p id="demo"></p>
+
+    <script>
+        const person = {name: "John", lastname: "Doe"}
+
+        Reflect.deleteProperty(person, "name")
+
+        document.getElementById("demo").innerHTML = Object.keys(person);
+    </script>
+
+    <hr>
+    <h4>Same as using the <b>delete</b> operator</h4>
+    <p id="demo2"></p>
+
+    <script>
+        const person2 = {name: "John", lastname: "Doe"}
+
+        delete person2.name
+
+        document.getElementById("demo2").innerHTML = Object.keys(person2);
+    </script>
+</body>
+</html>

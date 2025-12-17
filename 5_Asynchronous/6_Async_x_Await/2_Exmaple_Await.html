@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Basic Syntax</h2>
+
+    <p id="demo"></p>
+
+    <script>
+        async function myDisplay(params) {
+            let myPromise = new Promise(function(resolve, reject) {
+                resolve("I love You !!")
+            })
+            document.getElementById("demo").innerHTML = await myPromise;
+        }
+
+        myDisplay()
+    </script>
+
+    <hr>
+    <h2>Example without reject</h2>
+
+    <p id="demo2"></p>
+
+    <script>
+        async function myDisplay() {
+            let myPromise = new Promise(function(resolve) {
+                resolve("I love You !!");
+            });
+            document.getElementById("demo2").innerHTML = await myPromise;
+        }
+        
+        myDisplay()
+    </script>
+
+    <hr>
+    <h2>Waiting for a Timeout</h2>
+    
+    <p id="demo3"></p>
+
+    <script>
+        async function myDisplay() {
+            let myPromise = new Promise(function(resolve) {
+                setTimeout(function() { resolve("I love You!!");}, 3000)
+            })
+            document.getElementById("demo3").innerHTML = await myPromise
+        }
+
+        myDisplay()
+    </script>
+
+    <hr>
+    <h2>Waiting for a File</h2>
+
+    <p id="demo4"></p>
+
+    <script>
+        async function getFile() {
+            let myPromise = new Promise(function(resolve) {
+                let req = new XMLHttpRequest();
+                req.open('GET', "mycar.html")
+                req.onload = function() {
+                    if (req.status = 200) {
+                        resolve(req.response);
+                    } else {
+                        resolve("File not found");
+                    }
+                }
+                req.send();
+            })
+            document.getElementById('demo4').innerHTML = await myPromise
+        }
+
+        getFile()
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+
+    <script>
+        // Create an Iterator
+        const myIterator = Iterator.from("123456789")
+
+        // Now you can use the map method
+        // Map the Iterator 
+        const mappedIterator = myIterator.map(x => x * 2)
+
+        // Iterator over all elements
+        let text = "";
+        for (const x of mappedIterator) {
+            text += x + "<br>"
+        }
+        document.getElementById('demo').innerHTML = text // Hepler Function
+        
+
+    </script>
+</body>
+</html>

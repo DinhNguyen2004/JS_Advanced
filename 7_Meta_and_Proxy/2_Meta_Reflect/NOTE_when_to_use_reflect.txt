@@ -1,0 +1,6 @@
+Case	Use	Why
+Getting / setting values	Yes	If you need consistent return values
+Creating new objects	Yes	Reflect.construct() works with Proxy
+Calling a function with context	Yes	Reflect.apply() is cleaner than func.apply()
+Meta programming	Yes	Designed for low-level tasks
+Simple object work	No	Use normal JS syntax

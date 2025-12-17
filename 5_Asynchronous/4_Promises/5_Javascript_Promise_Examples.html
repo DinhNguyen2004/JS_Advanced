@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <p>To demonstrate the use of promises, we will use the callback examples from the previous chapter:</p>
+
+        <ul>
+            <li>Waiting for a Timeout</li>
+            <li>Waiting for a file</li>
+        </ul>
+    </div>
+
+    <hr>
+    <h2>Example Using Callback</h2>
+    <p id="demo"></p>
+    <script>
+        setTimeout(function() { myFunction("I love You !!!")}, 3000)
+
+        function myFunction(value) {
+            document.getElementById('demo').innerHTML = value
+        }
+    </script>
+
+    <hr>
+    <h2>Example Using Promise</h2>
+    <p id="demo2"></p>
+
+    <script>
+        let myPromise = new Promise(function(myResolve, myReject) {
+            setTimeout(function() { myResolve("I love you !!")}, 3000)
+        })
+
+        myPromise.then(function(value) {
+            document.getElementById('demo2').innerHTML = value
+        })
+    </script>
+</body>
+</html>

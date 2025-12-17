@@ -1,0 +1,6 @@
+Cases	Why Named Export
+Many functions	Clearly lists all functions
+Strictness needed	Prevents name typos
+Big projects	Improves consistency
+Utility sets	Matches module structure
+Tree-shaking	Removes unused code automatically

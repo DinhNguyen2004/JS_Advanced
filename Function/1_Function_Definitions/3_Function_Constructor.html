@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+
+    <script>
+        const myFunction = new Function("a", "b", "return a * b")
+
+        let x = myFunction(4,3)
+
+        document.getElementById('demo').textContent = x
+    </script>
+
+    <div>
+        Thực ra bạn không cần phải sử dụng hàm tạo. Ví dụ trên cũng tương tự như cách viết:
+    </div>
+
+    <p id="demo2"></p>
+
+    <script>
+        const myFunction2 = function(a,b) {return a * b}
+
+        let y = myFunction2(3,4)
+
+        document.getElementById('demo2').textContent = y
+
+    </script>
+</body>
+</html>

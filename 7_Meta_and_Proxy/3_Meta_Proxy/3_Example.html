@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Proxy</h1>
+<h2>The Proxy get() and set() Traps</h2>
+<h3>With Reflect.get() and Reflect.set()</h3>
+<p>Log changes to all property values:</p>
+
+<p id="demo"></p>
+
+<script>
+// Create an Object
+const user = { name: "Jan", age: 40 };
+
+// Create a Proxy
+const proxy = new Proxy(user, {
+  get(target, property) {
+    log("Getting: " + property);
+    // Safe forwarding with Reflect
+    return Reflect.get(target, property);
+  },
+  set(target, property, value) {
+    log("Setting: " + property);
+    // Safe forwarding with Reflect
+    return Reflect.set(target, property, value);
+  }
+});
+
+// Function to Log Object Access
+function log(message) {
+  const time = new Date().toLocaleTimeString();
+  document.getElementById("demo").innerHTML += "[" + time + "] " + message + "<br>";
+}
+
+// Code that read and write properties
+proxy.name = "John";
+proxy.age = 42;
+
+let text1 = proxy.name;
+let text2 = proxy.age
+</script>
+
+</body>
+</html>

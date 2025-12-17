@@ -1,0 +1,7 @@
+Toolbox Utilities (Helpers)
+Utilities work best with named exports if they contain multiple helpers:
+
+math.js
+stringUtils.js
+domHelpers.js
+dateHelpers.js

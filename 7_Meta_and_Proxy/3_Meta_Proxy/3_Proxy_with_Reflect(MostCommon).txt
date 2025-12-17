@@ -1,0 +1,8 @@
+Below is a demo that:
+
+Wraps an object in a Proxy
+Logs whenever a property is read or written
+Uses Reflect.get() and Reflect.set() inside the Proxy handlers
+get trap uses Reflect.get(target, property, receiver)
+set trap uses Reflect.set(target, property, value, receiver)
+Reflect makes the Proxy behavior match the normal object behavior

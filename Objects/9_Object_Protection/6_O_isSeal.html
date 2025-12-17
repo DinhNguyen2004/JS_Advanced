@@ -1,0 +1,28 @@
+<!-- 
+ The Object.isSealed() method can be used to check if an object is sealed.
+
+The Object.isSealed() returns true if an object is sealed.
+-->
+
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Objects</h1>
+<h2>The Object.isSealed() Method</h2>
+
+<p id="demo"></p>
+
+<script>
+// Create Object
+const person = {firstName:"John", lastName:"Doe"};
+
+// Seal Object
+Object.seal(person);
+
+// This will return true
+let answer =  Object.isSealed(person)
+document.getElementById("demo").innerHTML =answer;
+</script>
+
+</body>
+</html>

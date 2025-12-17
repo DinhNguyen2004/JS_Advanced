@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <b>Proxy lets you intercept operations on objects:</b>
+
+    <p id="demo"></p>
+
+    <script>
+        // Create an Object
+const user = { name: "Jan", age: 40 };
+
+// Wrap Object in a Proxy
+const proxy = new Proxy(user, {
+  // Use a set tap
+  set(target, property, value) {
+    // Log changes
+    log(property + ": " + value);
+    // Safe forwarding
+    return Reflect.set(target, property, value);
+  }
+});
+
+// Function for logging messages
+function log(message) {
+  const time = new Date().toLocaleTimeString();
+  document.getElementById("demo").innerHTML += "[" + time + "] " + message + "<br>";
+}
+
+// Change Properties
+proxy.name = "John";
+proxy.age = 45;
+proxy.name = "Paul";
+    </script>
+
+    <!-- Note
+Reflect can provide safe and unified forwarding calls.
+
+Reflect ensures that a Proxy behaves like a normal object. -->
+</body>
+</html>
